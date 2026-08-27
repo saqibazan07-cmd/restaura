@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savoria - Reservation</title>
+ <link rel="stylesheet" href="./reservation.css">
+
+<body>
+
+    
+
+   <header class="navbar">
+
+    <div class="logo">
+        SAVORIA
+        <span>RESTAURANT</span>
+    </div>
+
+    <div class="hamburger">☰</div>
+
+    <nav>
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./menu.html">Menu</a>
+        <a href="./reservation.html" class="active">Reservation</a>
+    </nav>
+
+    <button class="book-btn">
+        BOOK A TABLE
+    </button>
+
+</header>
+
+
+    </header>
+
+
+    
+
+    <section class="hero">
+
+        <small>RESERVE YOUR TABLE</small>
+
+        <h1>Reservation</h1>
+
+        <p>
+            Join us for an unforgettable dining experience.
+        </p>
+
+    </section>
+
+
+   
+
+    <section class="reservation-section">
+
+        <div class="reservation-wrapper">
+
+           
+
+            <div class="info">
+
+                <h2>Experience Savoria</h2>
+
+                <p>
+                    Reserve your table and let our chefs create
+                    an exceptional dining experience for you and
+                    your guests.
+                </p>
+
+
+                <div class="info-item">
+
+                    <h3>Opening Hours</h3>
+
+                    <p>
+                        Monday – Friday: 11:00 AM – 10:00 PM
+                    </p>
+
+                    <p>
+                        Saturday – Sunday: 10:00 AM – 11:00 PM
+                    </p>
+
+                </div>
+
+
+                <div class="info-item">
+
+                    <h3>Location</h3>
+
+                    <p>
+                        123 Gourmet Avenue<br>
+                        New York, NY 10001
+                    </p>
+
+                </div>
+
+
+                <div class="info-item">
+
+                    <h3>Contact</h3>
+
+                    <p>
+                        +1 (234) 567-890<br>
+                        reservations@savoria.com
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            
+
+            <div class="form-area">
+
+                <h2>Book a Table</h2>
+
+                <p>
+                    Please fill in the details below to reserve your table.
+                </p>
+
+
+                <form>
+
+                    <div class="field">
+
+                        <label>Full Name</label>
+
+                        <input
+                            type="text"
+                            placeholder="Your Name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>Email Address</label>
+
+                        <input
+                            type="email"
+                            placeholder="Your Email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>Phone Number</label>
+
+                        <input
+                            type="tel"
+                            placeholder="Your Phone"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>Guests</label>
+
+                        <select required>
+
+                            <option value="">
+                                Number of Guests
+                            </option>
+
+                            <option>1 Guest</option>
+                            <option>2 Guests</option>
+                            <option>3 Guests</option>
+                            <option>4 Guests</option>
+                            <option>5 Guests</option>
+                            <option>6 Guests</option>
+                            <option>7 Guests</option>
+                            <option>8+ Guests</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>Date</label>
+
+                        <input
+                            type="date"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>Time</label>
+
+                        <input
+                            type="time"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="field full">
+
+                        <label>Special Occasion</label>
+
+                        <select>
+
+                            <option value="">
+                                Select Occasion
+                            </option>
+
+                            <option>Birthday</option>
+                            <option>Anniversary</option>
+                            <option>Business Dinner</option>
+                            <option>Date Night</option>
+                            <option>Celebration</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field full">
+
+                        <label>Special Requests</label>
+
+                        <textarea
+                            placeholder="Any special requests or dietary requirements?"
+                        ></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="submit-btn"
+                        onclick="alert('thank you')"
+                    >
+                        Confirm Reservation
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+   
+
+    <footer>
+
+        © 2026
+        <strong>SAVORIA RESTAURANT</strong>.
+        All Rights Reserved.
+
+    </footer>
+    <script defer>
+    const hamburger = document.querySelector('.hamburger');
+    const nav = document.querySelector('nav');
+
+    hamburger.addEventListener('click', () => {
+        nav.classList.toggle('show');
+    });
+    
+</script>
+
+
+</body>
+</html>

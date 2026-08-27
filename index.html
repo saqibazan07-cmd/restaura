@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savoria | Restaurant</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+
+    <a href="index.html" class="logo">
+      <div class="logo-icon">S</div>
+
+      <div class="logo-text">
+        SAVORIA
+        <small>RESTAURANT</small>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="./reservation.html">Reservation</a></li>
+    </ul>
+
+    <a href="./reservation.html" class="nav-btn">Book A Table</a>
+ 
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+  </header>
+
+
+  <section class="hero">
+
+    <div class="hero-content">
+      <div class="eyebrow">Welcome To</div>
+
+      <h1>Savoria</h1>
+
+      <div class="hero-subtitle">Restaurant</div>
+
+      <p>
+        Good food brings people together.<br>
+        Experience a fine dining journey<br>
+        like never before.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="./reservation.html" class="primary-btn">Book A Table</a>
+        <a href="./menu.html" class="secondary-btn">Explore Menu</a>
+      </div>
+    </div>
+
+    <div class="hero-dish">
+      <img
+        src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=90"
+        alt="Signature Savoria dish">
+    </div>
+
+  </section>
+
+
+  <section class="features">
+
+    <div class="feature">
+      <div class="feature-icon">✦</div>
+      <h3>Fine Dining</h3>
+      <p>A perfect blend of elegance and exceptional cuisine.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature-icon">♨</div>
+      <h3>Fresh Ingredients</h3>
+      <p>We use the finest and freshest ingredients.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature-icon">♨</div>
+      <h3>Expert Chefs</h3>
+      <p>Crafted by passionate chefs with years of experience.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature-icon">✿</div>
+      <h3>Great Ambience</h3>
+      <p>A cozy and elegant atmosphere for every occasion.</p>
+    </div>
+
+  </section>
+
+
+  <section class="popular">
+
+    <div class="section-label">Our Selection</div>
+
+    <h2>Popular Dishes</h2>
+
+    <div class="gold-line"></div>
+
+    <div class="dish-grid">
+
+      <div class="dish-card">
+        <div class="dish-image">
+          <img
+            src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85"
+            alt="Grilled Ribeye Steak">
+        </div>
+
+        <div class="dish-info">
+          <h3>Grilled Ribeye Steak</h3>
+          <span>$24.99</span>
+        </div>
+      </div>
+
+
+      <div class="dish-card">
+        <div class="dish-image">
+          <img
+            src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=85"
+            alt="Creamy Alfredo Pasta">
+        </div>
+
+        <div class="dish-info">
+          <h3>Creamy Alfredo Pasta</h3>
+          <span>$16.99</span>
+        </div>
+      </div>
+
+
+      <div class="dish-card">
+        <div class="dish-image">
+          <img
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85"
+            alt="Chocolate Lava Cake">
+        </div>
+
+        <div class="dish-info">
+          <h3>Chocolate Lava Cake</h3>
+          <span>$8.99</span>
+        </div>
+      </div>
+
+    </div>
+
+    <a href="#" class="menu-btn">View Full Menu</a>
+
+  </section>
+
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("navLinks");
+      nav.classList.toggle("show");
+    }
+  </script>
+
+</body>
+</html>
